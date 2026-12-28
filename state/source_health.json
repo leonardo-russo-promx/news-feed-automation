@@ -5,150 +5,6 @@
     "health": "healthy",
     "item_dates": [
       {
-        "at": "2026-11-26T00:16:54+00:00",
-        "id": "d9bee753269051dac64bdfaab310e7816b5453aa4fa190b55bdc84ee15e77a44"
-      },
-      {
-        "at": "2026-11-26T00:16:54+00:00",
-        "id": "e1be05e13da9edb44f577fcb2aa044d1be5a2b103d2af39085938f8f4b525393"
-      },
-      {
-        "at": "2026-11-26T00:16:54+00:00",
-        "id": "87084416c623b0ef116f5d30a2ee82e50ccc6d404476ace34920142e8f23d4f2"
-      },
-      {
-        "at": "2026-11-26T00:16:54+00:00",
-        "id": "a65d7ddca2ca3105ea75fe84b95b7c2fa740e1a8b721d3754a2b06b513341d70"
-      },
-      {
-        "at": "2026-11-26T00:16:54+00:00",
-        "id": "d3d84a680e82235ac7728be9e29dd0b4d6208a70dab240793345a36e092cfefa"
-      },
-      {
-        "at": "2026-11-26T00:16:54+00:00",
-        "id": "97b741586c55dd8296546b07df391202f1bd4b194d41d9b2d5bdf77bd925f236"
-      },
-      {
-        "at": "2026-11-26T00:16:54+00:00",
-        "id": "4148c2fb79bfed0831e1e44b656cfc600e155acf1203f300969bfdb9556e006a"
-      },
-      {
-        "at": "2026-11-26T00:16:54+00:00",
-        "id": "599c209da3b4896de3d6e754d44bad4c38d03d5a226e2befe725b0abcd37617f"
-      },
-      {
-        "at": "2026-11-26T00:16:54+00:00",
-        "id": "a743a18fb4071e1eda94cec79f118090abb542414323131af78106b6fda83242"
-      },
-      {
-        "at": "2026-11-25T00:10:31+00:00",
-        "id": "2572c7cf637c22579283b3a0091ec98e51e8a8acc0d7c9f836b13eef73b02af2"
-      },
-      {
-        "at": "2026-11-25T00:10:31+00:00",
-        "id": "6f4fdeaeb6445bd25fb663e975c029e14e239e76519d0431135183a95d01eef3"
-      },
-      {
-        "at": "2026-11-25T00:10:31+00:00",
-        "id": "773ed799544c1825edb3eeb042284222cf7c3bcb45a5fd839bd42fffa226bd2f"
-      },
-      {
-        "at": "2026-11-25T00:10:31+00:00",
-        "id": "d798c11d21ac49ab3c77f6b1f295df866f4754b3978b9b6df9ad18bc58ea9939"
-      },
-      {
-        "at": "2026-11-25T00:10:31+00:00",
-        "id": "cd075769e42ea239a99699869e2e385659244463690c5f7c237812f22eee00bf"
-      },
-      {
-        "at": "2026-11-25T00:10:31+00:00",
-        "id": "260daef7dfa083ad995d27c8908ce4fcd372ca4e486b234f6520d1f203ba929b"
-      },
-      {
-        "at": "2026-11-25T00:10:31+00:00",
-        "id": "afbc42448f6df4a8f01cb35cfead38cc3a3a1ddd5785e25d5a452bd9083d82a1"
-      },
-      {
-        "at": "2026-11-25T00:10:31+00:00",
-        "id": "8ddaa195155748bbe2c6d8ec8310bbbcce2cd2fe32daa627d32f133954f5b559"
-      },
-      {
-        "at": "2026-11-25T00:10:31+00:00",
-        "id": "09e891abc5f6dd422de3cbb032e9b34861770485f40d48f6c895b3090bfcbde3"
-      },
-      {
-        "at": "2026-11-25T00:10:31+00:00",
-        "id": "dd319ec1c0006c1c2b4b263819e2edd444df3cd8139dd3f266cb2208374dbf9f"
-      },
-      {
-        "at": "2026-11-25T00:10:31+00:00",
-        "id": "c43cf75e64bd59022238917db99b94e47afdd4f691d09898ce38bd67f0cf99a8"
-      },
-      {
-        "at": "2026-11-25T00:10:31+00:00",
-        "id": "00ce10a2c780edccf2ef80112e4a39385a88df561021fc632ab4c458140712c6"
-      },
-      {
-        "at": "2026-11-25T00:10:31+00:00",
-        "id": "a01a63c47651e189dc6b4afb9dfcce9fd09e6c8d01343e9061e69e9a7e74c248"
-      },
-      {
-        "at": "2026-11-25T00:10:31+00:00",
-        "id": "f08ecf0d1f2983b2d5b2ab5c8da9d0fece85169c1ba73e874741365c910f146d"
-      },
-      {
-        "at": "2026-11-24T00:13:11+00:00",
-        "id": "8000c3fc604a429bf5d838485302c4b2e3e10defaf4d0d14865776a0176b4941"
-      },
-      {
-        "at": "2026-11-24T00:13:11+00:00",
-        "id": "90a7fe7c1e18464e8d83880efa7b9d3159bf1acf517dcb5bb6e04c113c9f7761"
-      },
-      {
-        "at": "2026-11-24T00:13:11+00:00",
-        "id": "553fe0ede6c3d1e1e314bc2ab450a6eeb2ab70fee18e352080a5a0e49e354b88"
-      },
-      {
-        "at": "2026-11-24T00:13:11+00:00",
-        "id": "30c5799d1953ac963357355ca2a6b7e3ca07cb1d165dd664200066f9d0824baf"
-      },
-      {
-        "at": "2026-11-24T00:13:11+00:00",
-        "id": "2243cabda6e3e4aa07273ae2ebd950a5d45847a7f1490a6ab6f8be292218a8aa"
-      },
-      {
-        "at": "2026-11-24T00:13:11+00:00",
-        "id": "6824c25ec35348a7aec9ef67dd9188a61961a30ca959d05b47dcb989900fb648"
-      },
-      {
-        "at": "2026-11-24T00:13:11+00:00",
-        "id": "d7e69d6a182cf859dd86b69daddd9fdaeb6326b5a4cf2fbf736b6c86b47420a0"
-      },
-      {
-        "at": "2026-11-24T00:13:11+00:00",
-        "id": "736bfb5c4087c73ed3bf6919e0b6982f4f69325568cb7ddcc9ce859dc4019ec2"
-      },
-      {
-        "at": "2026-11-24T00:13:11+00:00",
-        "id": "f7a0380eac02d06352b03f5c42016d354780cb3b7279b054a9dd47c635cab222"
-      },
-      {
-        "at": "2026-11-24T00:13:11+00:00",
-        "id": "eac1c3bfed058b70ac58861f1fb2b65264bf3554dc9c2e0488fa47dae1127a86"
-      },
-      {
-        "at": "2026-11-24T00:13:11+00:00",
-        "id": "bbe245f7a7e03597963eadb6905c35035600aa5e48f0fb451b9cd19647391fe8"
-      },
-      {
-        "at": "2026-11-24T00:13:11+00:00",
-        "id": "c1578417c3ad59845bdebce930207fd2411e2f192f30d16190f40ff758a1df3f"
-      },
-      {
-        "at": "2026-11-24T00:13:11+00:00",
-        "id": "bea8b02e43213a4b6fe91fef20738344aa900d9ef5b80c044018e9889dbe3678"
-      },
-      {
         "at": "2026-12-04T23:55:00+00:00",
         "id": "281611bc4be5b6fea92f745d366e5d7035eb9357cd99b6ec8ec16caa1507b383"
       },
@@ -687,22 +543,58 @@
       {
         "at": "2026-12-15T00:07:57+00:00",
         "id": "790899a789125e189235a18e9859f7b8fe880537de78d61fd1ef285936e70608"
+      },
+      {
+        "at": "2026-12-24T00:00:52+00:00",
+        "id": "b5fa509045174d78307d803805b43ec208a10ded3e8f3bff5451d9af7f9b1142"
+      },
+      {
+        "at": "2026-12-23T23:59:08+00:00",
+        "id": "6559784f9f8f5d578bc706e4d316f8f292f98b60d2eb1e0056091e95f93c9d3c"
+      },
+      {
+        "at": "2026-12-23T00:15:15+00:00",
+        "id": "fb3dcc5b595a1a3b5ff91befd5563c3a4c946924d8de6e716a93a56bb2cec1f8"
+      },
+      {
+        "at": "2026-12-23T00:15:15+00:00",
+        "id": "db26296569717f933caf5caa94830482f5a755e67b7afa5e9ee7d6f5a42b3c8c"
+      },
+      {
+        "at": "2026-12-23T00:15:15+00:00",
+        "id": "4fc0e705ff19fe5955e65d1836585b5d46498c41e529187a9e6bd7286acadc56"
+      },
+      {
+        "at": "2026-12-23T00:13:34+00:00",
+        "id": "ffb17057a18a799254f315ae49f9c71702802568ee56df3745b3bc85631fe9d3"
+      },
+      {
+        "at": "2026-12-23T00:11:16+00:00",
+        "id": "f9e57c773d2c3dcca1be9a388ada2c984a58a4afe983faf52ad52629f26c3406"
+      },
+      {
+        "at": "2026-12-23T00:10:49+00:00",
+        "id": "a3fbef1cc9bcbeee49d867f8c67e8e9fe302cd4af125528882368ac3ad70d6cc"
+      },
+      {
+        "at": "2026-12-22T00:03:26+00:00",
+        "id": "bf0845780f6c89122bed2efc2fe6e46065ab283428d9fc73d6f85d1bd7536a45"
       }
     ],
-    "items_30d": 171,
-    "items_last_run": 2431,
-    "last_check": "2026-12-21T12:34:46.054416+00:00",
+    "items_30d": 144,
+    "items_last_run": 2410,
+    "last_check": "2026-12-28T13:54:12.910330+00:00",
     "last_error": null,
     "last_error_at": null,
     "last_modified": null,
-    "last_success": "2026-12-21T12:34:46.054416+00:00",
-    "newest_item_at": "2026-12-18T23:15:16+00:00",
+    "last_success": "2026-12-28T13:54:12.910330+00:00",
+    "newest_item_at": "2026-12-24T00:00:52+00:00",
     "resolved_feed_url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss",
     "suspended_since": null
   },
   "cat-blog": {
     "consecutive_failures": 0,
-    "etag": "W/\"6b23f730-1ba00\"",
+    "etag": "W/\"6b23f747-1ba00\"",
     "health": "healthy",
     "item_dates": [
       {
@@ -720,11 +612,11 @@
     ],
     "items_30d": 3,
     "items_last_run": 5,
-    "last_check": "2026-12-21T12:34:46.054416+00:00",
+    "last_check": "2026-12-28T13:54:12.910330+00:00",
     "last_error": null,
     "last_error_at": null,
-    "last_modified": "Thu, 17 Dec 2026 14:52:32 GMT",
-    "last_success": "2026-12-21T12:34:46.054416+00:00",
+    "last_modified": "Thu, 17 Dec 2026 14:52:55 GMT",
+    "last_success": "2026-12-28T13:54:12.910330+00:00",
     "newest_item_at": "2026-12-16T07:00:00+00:00",
     "resolved_feed_url": "https://microsoft.github.io/mcscatblog/feed",
     "suspended_since": null
@@ -740,12 +632,12 @@
       }
     ],
     "items_30d": 1,
-    "items_last_run": 1,
-    "last_check": "2026-12-21T12:34:46.054416+00:00",
+    "items_last_run": 0,
+    "last_check": "2026-12-28T13:54:12.910330+00:00",
     "last_error": null,
     "last_error_at": null,
     "last_modified": "Mon, 24 Aug 2026 18:22:53 GMT",
-    "last_success": "2026-12-21T12:34:46.054416+00:00",
+    "last_success": "2026-12-28T13:54:12.910330+00:00",
     "newest_item_at": "2026-12-21T12:34:46.816644+00:00",
     "resolved_feed_url": null,
     "suspended_since": null
@@ -761,48 +653,40 @@
       }
     ],
     "items_30d": 1,
-    "items_last_run": 1,
-    "last_check": "2026-12-21T12:34:46.054416+00:00",
+    "items_last_run": 0,
+    "last_check": "2026-12-28T13:54:12.910330+00:00",
     "last_error": null,
     "last_error_at": null,
     "last_modified": "Wed, 16 Dec 2026 01:05:07 GMT",
-    "last_success": "2026-12-21T12:34:46.054416+00:00",
+    "last_success": "2026-12-28T13:54:12.910330+00:00",
     "newest_item_at": "2026-12-21T12:34:46.710857+00:00",
     "resolved_feed_url": null,
     "suspended_since": null
   },
   "devblogs-all": {
     "consecutive_failures": 0,
-    "etag": "W/\"f028ef933801fe89e621503ff8a4be35\"",
+    "etag": "W/\"0fd707850c431dce51a3ca3bc3937db8\"",
     "health": "healthy",
     "item_dates": [
       {
-        "at": "2026-11-23T10:25:28+00:00",
-        "id": "891ebef0cad9f3885dca185e9b55c2abf63254583b1c68ce75b74057394fa643"
-      },
-      {
-        "at": "2026-11-25T11:46:06+00:00",
-        "id": "6211107a3b6607b372c53c63865d39dc321b01556e0b3e9501e50f6f4aad3074"
-      },
-      {
-        "at": "2026-11-24T15:23:13+00:00",
-        "id": "741fcd8b2d9b09ab71371a64998d3a1da69aec92eac12ffc5662f5b46fc0c906"
+        "at": "2026-12-21T20:00:00+00:00",
+        "id": "5a7ca9fa0856a71f3e9d6bb159ba25fc56f7f29ea3cec1d45031a75c57a9ff68"
       }
     ],
-    "items_30d": 3,
+    "items_30d": 1,
     "items_last_run": 10,
-    "last_check": "2026-12-21T12:34:46.054416+00:00",
+    "last_check": "2026-12-28T13:54:12.910330+00:00",
     "last_error": null,
     "last_error_at": null,
-    "last_modified": "Wed, 16 Dec 2026 21:16:42 GMT",
-    "last_success": "2026-12-21T12:34:46.054416+00:00",
-    "newest_item_at": "2026-11-25T11:46:06+00:00",
+    "last_modified": "Tue, 22 Dec 2026 22:31:05 GMT",
+    "last_success": "2026-12-28T13:54:12.910330+00:00",
+    "newest_item_at": "2026-12-21T20:00:00+00:00",
     "resolved_feed_url": "https://devblogs.microsoft.com/feed/",
     "suspended_since": null
   },
   "dynamics-blog": {
     "consecutive_failures": 0,
-    "etag": "\"be642d95695e52bc3a17a3f6c5e097a2-gzip\"",
+    "etag": "\"d1564507e56bc87300939202c6307aef-gzip\"",
     "health": "healthy",
     "item_dates": [
       {
@@ -860,28 +744,20 @@
     ],
     "items_30d": 13,
     "items_last_run": 10,
-    "last_check": "2026-12-21T12:34:46.054416+00:00",
+    "last_check": "2026-12-28T13:54:12.910330+00:00",
     "last_error": null,
     "last_error_at": null,
-    "last_modified": "Wed, 16 Dec 2026 17:09:33 GMT",
-    "last_success": "2026-12-21T12:34:46.054416+00:00",
+    "last_modified": "Mon, 21 Dec 2026 18:43:02 GMT",
+    "last_success": "2026-12-28T13:54:12.910330+00:00",
     "newest_item_at": "2026-12-16T17:09:31+00:00",
     "resolved_feed_url": "https://www.microsoft.com/en-us/dynamics-365/blog/feed/",
     "suspended_since": null
   },
   "foundry-blog": {
     "consecutive_failures": 0,
-    "etag": "W/\"bdbcc6cf49fca6a7a6011762dffb78fa\"",
+    "etag": "W/\"0fd707850c431dce51a3ca3bc3937db8\"",
     "health": "healthy",
     "item_dates": [
-      {
-        "at": "2026-11-21T18:12:21+00:00",
-        "id": "4725b1eeb6c9340e5cf230f3fec952795f46e115208f3b21985de6e0ac1f2b5f"
-      },
-      {
-        "at": "2026-11-24T16:00:51+00:00",
-        "id": "f40c9f6c3ab2262e4218707775844545c71c40ff51a21612dedfbac0c6a01ac2"
-      },
       {
         "at": "2026-12-11T17:05:24+00:00",
         "id": "554cbda8785e4ded43a99eb8e2e1a10adb51c4b1cd21463805d62e3589e6da7d"
@@ -909,16 +785,20 @@
       {
         "at": "2026-12-14T16:00:18+00:00",
         "id": "35c88c91b2517928363bafbb03d11f97d90a910cf3078f1a811233699890c166"
+      },
+      {
+        "at": "2026-12-18T23:55:03+00:00",
+        "id": "10481e7bd58c5ecc3de0d53c5ecc634638bf87d2b16f5ef58f27ed540bc8a486"
       }
     ],
-    "items_30d": 9,
+    "items_30d": 8,
     "items_last_run": 10,
-    "last_check": "2026-12-21T12:34:46.054416+00:00",
+    "last_check": "2026-12-28T13:54:12.910330+00:00",
     "last_error": null,
     "last_error_at": null,
-    "last_modified": "Thu, 17 Dec 2026 03:18:17 GMT",
-    "last_success": "2026-12-21T12:34:46.054416+00:00",
-    "newest_item_at": "2026-12-15T17:00:08+00:00",
+    "last_modified": "Tue, 22 Dec 2026 22:31:05 GMT",
+    "last_success": "2026-12-28T13:54:12.910330+00:00",
+    "newest_item_at": "2026-12-18T23:55:03+00:00",
     "resolved_feed_url": "https://devblogs.microsoft.com/foundry/feed/",
     "suspended_since": null
   },
@@ -929,7 +809,7 @@
     "item_dates": [],
     "items_30d": 0,
     "items_last_run": 0,
-    "last_check": "2026-12-21T12:34:46.054416+00:00",
+    "last_check": "2026-12-28T13:54:12.910330+00:00",
     "last_error": null,
     "last_error_at": null,
     "last_modified": null,
@@ -954,18 +834,6 @@
       {
         "at": "2026-11-30T16:00:00+00:00",
         "id": "bf01440d21fc771b4055f1a0fd8302829469fa485c2ecf201fcc58564d1bc184"
-      },
-      {
-        "at": "2026-11-25T16:00:00+00:00",
-        "id": "f1cc6317a0ededabaea2c7d78d4baae293a3bee143e45cd1a10fdd4aa28ad8d0"
-      },
-      {
-        "at": "2026-11-25T15:00:00+00:00",
-        "id": "9c60ae96c5680390aa1a7e0f6e92b9a355aa8aec4bbd32600fde9a4f43a63aaf"
-      },
-      {
-        "at": "2026-11-24T16:00:00+00:00",
-        "id": "40ac33f40767aef997c08bc249964c537e796b19d3f08688b542294ffe4662b4"
       },
       {
         "at": "2026-12-10T22:01:44+00:00",
@@ -1006,16 +874,28 @@
       {
         "at": "2026-12-15T16:00:00+00:00",
         "id": "e1430ad15c8a9c939c943a2fd7a650cf0bffc59e934d56657d9524441805017a"
+      },
+      {
+        "at": "2026-12-22T16:00:00+00:00",
+        "id": "c0c57f6011b7b19bfe7399694a02aa94359fbf0d97bcbec353f459486e15af69"
+      },
+      {
+        "at": "2026-12-21T17:30:16+00:00",
+        "id": "48857fa8de9b8c021da701594d66e777765bbbf5d5c4315e24688ee9d96f7eac"
+      },
+      {
+        "at": "2026-12-21T16:00:00+00:00",
+        "id": "7b4968b29b556a7ce10733602bfd702c2fea772f2e6926f722eda101a07d596e"
       }
     ],
     "items_30d": 16,
     "items_last_run": 10,
-    "last_check": "2026-12-21T12:34:46.054416+00:00",
+    "last_check": "2026-12-28T13:54:12.910330+00:00",
     "last_error": null,
     "last_error_at": null,
     "last_modified": "Mon, 30 Nov 2026 16:00:03 GMT",
-    "last_success": "2026-12-21T12:34:46.054416+00:00",
-    "newest_item_at": "2026-12-18T16:00:00+00:00",
+    "last_success": "2026-12-28T13:54:12.910330+00:00",
+    "newest_item_at": "2026-12-22T16:00:00+00:00",
     "resolved_feed_url": "https://github.blog/news-insights/product-news/feed/",
     "suspended_since": null
   },
@@ -1031,18 +911,18 @@
     ],
     "items_30d": 1,
     "items_last_run": 0,
-    "last_check": "2026-12-21T12:34:46.054416+00:00",
+    "last_check": "2026-12-28T13:54:12.910330+00:00",
     "last_error": null,
     "last_error_at": null,
     "last_modified": null,
-    "last_success": "2026-12-21T12:34:46.054416+00:00",
+    "last_success": "2026-12-28T13:54:12.910330+00:00",
     "newest_item_at": "2026-12-07T16:39:02.185315+00:00",
     "resolved_feed_url": null,
     "suspended_since": null
   },
   "message-center": {
     "consecutive_failures": 0,
-    "etag": "W/\"6b291bf4-6052d\"",
+    "etag": "W/\"6b325932-60804\"",
     "health": "healthy",
     "item_dates": [
       {
@@ -1052,14 +932,6 @@
       {
         "at": "2026-12-11T22:26:28+00:00",
         "id": "b8699c4d1560aa44e865418e202fea1fdfab1cab0aada8b57ec0351db4d85fe5"
-      },
-      {
-        "at": "2026-11-24T17:22:22+00:00",
-        "id": "cea103465aeff656a971c708782b3b9569a0fc7e41d50151d35267c1a6bda5f8"
-      },
-      {
-        "at": "2026-11-24T00:36:31+00:00",
-        "id": "30de255a2d4e0bb0fc9beae1a7634baa754859411e1bfc56faf64927bd6473ad"
       },
       {
         "at": "2026-11-30T17:11:31+00:00",
@@ -1074,10 +946,6 @@
         "id": "01da16de0c7bb87cc12dafbf6066d2d0718a53d7460360b3341dd340ebe189f3"
       },
       {
-        "at": "2026-11-24T17:25:39+00:00",
-        "id": "849e103c1bf198e603528ec850e6739155be81375f8335d41e43f36b8d332c70"
-      },
-      {
         "at": "2026-12-08T17:36:07+00:00",
         "id": "119721721f3492ab85c94ef7f08e36d2c7e6c7f43a4fd4f92f9f324b2f7a7a04"
       },
@@ -1086,16 +954,8 @@
         "id": "b7eea165918c51bc156ec27903e7274863243d5d31ec53e517311a3578fa69f0"
       },
       {
-        "at": "2026-11-24T21:41:08+00:00",
-        "id": "f525b3ceb28ee5e5b5877ad703a9e75287e5e80bdbfabd6ecdcc150a42244001"
-      },
-      {
         "at": "2026-12-17T17:51:32+00:00",
         "id": "9bb2342cfae33698e723e80922eb1f1356cd1bf75e495ba8363aee41a56e7ead"
-      },
-      {
-        "at": "2026-11-25T17:12:08+00:00",
-        "id": "14135a92c23525b6a821922da7c9357e36ba52a0fb7adb486174f1e64a1b34db"
       },
       {
         "at": "2026-12-01T18:50:58+00:00",
@@ -1150,28 +1010,12 @@
         "id": "231e39a7b18602f9d3d5f2b17c9f5f27466fb5a2f010a2d3db3920f56a33d566"
       },
       {
-        "at": "2026-11-23T22:15:32+00:00",
-        "id": "159f6ba99e33bb6f75ab28a156b2b8344a4068cbac42db912e231e7a823c0dd3"
-      },
-      {
-        "at": "2026-11-24T17:06:14+00:00",
-        "id": "a99a84ff9b859d6636bc470db10ba5fd8fbe44f9d003fbbcc3b360ee546b5a0e"
-      },
-      {
         "at": "2026-12-18T22:14:28+00:00",
         "id": "a01370515860cc224b49ecd40b896c2eefeb4286eb273145e6357f4a2b24cd41"
       },
       {
-        "at": "2026-11-23T22:19:25+00:00",
-        "id": "9a496c98dd206eaeb1fe7ec60e0ce562d3cf9242bd900392d1ff7cda07e51b78"
-      },
-      {
         "at": "2026-12-14T17:20:00+00:00",
         "id": "5505537a2f565706424fd35da5d95ad11baa09bd16cf6cdd831570a83f68cc45"
-      },
-      {
-        "at": "2026-11-24T22:37:45+00:00",
-        "id": "d0e4ddeb2d483b6e8253fbfa04f8f8dd3d0bafda4db0d6f95a4b71477ed14b42"
       },
       {
         "at": "2026-12-16T19:03:51+00:00",
@@ -1182,18 +1026,6 @@
         "id": "6c48d134965a7a353f778cd31857b54c639ac3123406f24c8648b4c7cb8ae0e8"
       },
       {
-        "at": "2026-11-24T18:13:16+00:00",
-        "id": "265a5bf18a03b255c32fed3cd9705a0df9ccf61a7b77f25ff8d82403a969a46a"
-      },
-      {
-        "at": "2026-11-24T00:39:07+00:00",
-        "id": "9fe9f9c53d1f4d5cd1470694010ea4ae2d0a586b594614d94ca440e7fb6daea5"
-      },
-      {
-        "at": "2026-11-24T17:05:20+00:00",
-        "id": "713f9f6758ecddc237ab4cdd0ab49fdb93624f73347a8cc59ad709e6e0b0155e"
-      },
-      {
         "at": "2026-12-10T18:16:42+00:00",
         "id": "ad7a648e9e2f009a411f72af5c2d088d00565df184df96bd64a1585301dad235"
       },
@@ -1202,120 +1034,20 @@
         "id": "9c55957594fb2432266ab307470e4a316dc47b2a5bef7966137f931f15fc9954"
       },
       {
-        "at": "2026-11-24T17:05:55+00:00",
-        "id": "af1cfa4053d8a4b717994a5a57cc270658b41f8257458cc91c67449b37d8c78f"
-      },
-      {
         "at": "2026-12-08T17:24:20+00:00",
         "id": "b4f21d538f4d5227b95f6e3ed9d4894c1ea4a8f6be890badec45293eccfff9c2"
-      },
-      {
-        "at": "2026-11-25T23:41:39+00:00",
-        "id": "bd3212d945f6cc5046559748a8104617dfce127f4d4f20e695d933e5f04e09ec"
-      },
-      {
-        "at": "2026-11-25T23:38:56+00:00",
-        "id": "2f7037f437b4de08e3380c2bcaccecec7595e4e3f46ab6530c2afbb37dbefa1b"
-      },
-      {
-        "at": "2026-11-25T23:38:20+00:00",
-        "id": "9102eec75271d63b3519778f2e7ea7a6ec5e74fba505852f167baa2a1ff7c38f"
-      },
-      {
-        "at": "2026-11-25T23:35:32+00:00",
-        "id": "30fa0242dc09a03078972bcc7315500dcec14c53ffb27695f5d9840d3210723e"
-      },
-      {
-        "at": "2026-11-25T21:45:46+00:00",
-        "id": "3dd8c7f520f1ef523141d7de6bb2ccc35a4f9f6700566d68c252559f990a0db4"
-      },
-      {
-        "at": "2026-11-25T20:58:16+00:00",
-        "id": "71a0a22c5022d69bf68068e47990b3b871b7af3073141fd37f6ff95b3f4a6f9f"
       },
       {
         "at": "2026-12-16T23:56:01+00:00",
         "id": "25ad9e2ee0af600fafe199c2b87be091000c6e4f8d9367e76c936d8079605574"
       },
       {
-        "at": "2026-11-25T18:05:59+00:00",
-        "id": "ea98f7aee98a79242df6473f177fe04dddd6572d393abaf74364ebd22fa59cee"
-      },
-      {
-        "at": "2026-11-25T00:23:25+00:00",
-        "id": "dc55839ed8c0a70af65af897a00162fea30b447996f5d5111b5c6f0194cc1ba4"
-      },
-      {
-        "at": "2026-11-24T22:45:53+00:00",
-        "id": "8636c1538fbaba6541ebda724459fd4a252117fda2cbb3b5548b7b04e40543cc"
-      },
-      {
-        "at": "2026-11-24T22:45:25+00:00",
-        "id": "254384a5768b76d45fdbe5d6cd022b4c5f487d967b2b667944e2f700f4ad177c"
-      },
-      {
-        "at": "2026-11-24T22:44:49+00:00",
-        "id": "79b2c797cc83dbd5e8c0c34e838d3eb5a714a6df18437cf387a6e5cfa29a7097"
-      },
-      {
-        "at": "2026-11-24T22:42:44+00:00",
-        "id": "70244ea8e449d98faf8486e5936122e35c6e58d3ab27276c8782101be5b6e713"
-      },
-      {
-        "at": "2026-11-24T22:39:51+00:00",
-        "id": "c81adf8ed6a0416b01d196d0ca63e2317c91707e87fa3f941def7ce7706bca50"
-      },
-      {
-        "at": "2026-11-24T22:37:47+00:00",
-        "id": "46ee8e866bb33d8f68223db0b4737ccf0bdd40ffb3fd24a248792f18a83bd082"
-      },
-      {
-        "at": "2026-11-24T21:46:57+00:00",
-        "id": "06fb19c6c50910a558b7c77bcb1f9a0aa54a90ada9b0c63b8cd71d480f0aaa82"
-      },
-      {
-        "at": "2026-11-24T21:45:09+00:00",
-        "id": "1258cebde2e994d6dfc39e4c795c304753e5db58a966cb971e622f83fc5affd0"
-      },
-      {
         "at": "2026-11-30T14:18:42+00:00",
         "id": "29259971b05994adae20a9e7889a46804cc39ec34dca5332af3fe1b2a9044b88"
       },
       {
-        "at": "2026-11-24T21:37:16+00:00",
-        "id": "8040800000d4ce3c40407b0a6e952086f0dc09805c4fc7dd61ce22e240deacb9"
-      },
-      {
-        "at": "2026-11-24T17:20:28+00:00",
-        "id": "8ca0e006a79a568162e871b980932a054fece1c5374a63a56415007ec4a2d1e5"
-      },
-      {
         "at": "2026-12-08T18:03:03+00:00",
         "id": "188660fb8b283fcdbbe98debfbe6fa4df5fabc659c884cf2de31f0cda45521eb"
-      },
-      {
-        "at": "2026-11-23T22:43:52+00:00",
-        "id": "f5a154302f501e8c990ac3e3f0c252fb9fa4022f94d002845c422b7431c66706"
-      },
-      {
-        "at": "2026-11-23T22:41:42+00:00",
-        "id": "8d3b3d5e9159b17b13641cfbb3b26526aab603d662453fa8d6a670d2375972a4"
-      },
-      {
-        "at": "2026-11-23T22:41:11+00:00",
-        "id": "f9aa39c95355cf7824ccf384d28aebd3d3b1a4e32473635b9b27d2a6ce644880"
-      },
-      {
-        "at": "2026-11-23T22:27:57+00:00",
-        "id": "4c3a41ce11f59169773f1597ac8975bf5352fc93d702c3b30744dfe9276e1dc1"
-      },
-      {
-        "at": "2026-11-23T22:25:28+00:00",
-        "id": "ec8dc45e3e642e29f72118cb4231596f20ce2905844f9d7ffd3510f872455fef"
-      },
-      {
-        "at": "2026-11-23T17:25:52+00:00",
-        "id": "9c5024d2362811e1b3545868ba08a42da17d714d3ac96fb7f37cb38f34eb3b32"
       },
       {
         "at": "2026-12-07T14:51:55+00:00",
@@ -2012,16 +1744,124 @@
       {
         "at": "2026-12-14T22:09:59+00:00",
         "id": "e3f85519543145aba4fdea3a4a6f825c2494fe7a2b36cb263bd5db09fb79a308"
+      },
+      {
+        "at": "2026-12-25T19:33:18+00:00",
+        "id": "331fbad21c7b51e8677b76ba224990b5a94e6ed2ad5b0d686412301bae273cf3"
+      },
+      {
+        "at": "2026-12-25T19:31:59+00:00",
+        "id": "5647d6f8ab4577264e187ef3be4d5b00fe5603de9ec518659b1170b2f612bfa9"
+      },
+      {
+        "at": "2026-12-24T23:17:45+00:00",
+        "id": "4b77d654cfc835f1f26ce17f647f2c40e794be721501f0ae1e0f42bb83bb702b"
+      },
+      {
+        "at": "2026-12-24T23:17:11+00:00",
+        "id": "1ee993b6774fbe0333c69958e6928a6fa2708a142a5ad80a1c518437747deca2"
+      },
+      {
+        "at": "2026-12-24T23:08:35+00:00",
+        "id": "f1cc42237098747a0e805955e29141c5f3760180f5e01a3a3a2eab3bca35cc45"
+      },
+      {
+        "at": "2026-12-24T19:36:55+00:00",
+        "id": "40a8fc378add00a859f3c9079e2a5d322cff89aa0ae67844b02f5c3d2234f373"
+      },
+      {
+        "at": "2026-12-24T07:00:17+00:00",
+        "id": "d6c533b284fdf81d98d16ab153a8f05629d2790704b0a15ddb9d8a6a2221131f"
+      },
+      {
+        "at": "2026-12-24T01:00:44+00:00",
+        "id": "088c27191db4f16df6fa5be3d7b83799f8362ca10584946d279e3c79c852bc4c"
+      },
+      {
+        "at": "2026-12-23T21:45:25+00:00",
+        "id": "d009490e03df8595cd675e43f5c2728ece5e6347545616ed84537dd1a6f3bda2"
+      },
+      {
+        "at": "2026-12-23T21:45:20+00:00",
+        "id": "e268358e135e36fa723e480f3ff5f2c3e72215c488dbac64c11524744140acea"
+      },
+      {
+        "at": "2026-12-23T17:24:09+00:00",
+        "id": "c19afcc4ee80fcc8bef6b289551a3a6e693bf80433e638a34613a220cf00af28"
+      },
+      {
+        "at": "2026-12-23T17:19:53+00:00",
+        "id": "e3a410cfc405072286549efe233873349b8b93dd7e4b7886067d54e9db07c8a0"
+      },
+      {
+        "at": "2026-12-23T17:08:11+00:00",
+        "id": "c9d8ed1c01e0fa46993b92e6b61b31dee689b6f7189708d44cf81a489b957ce8"
+      },
+      {
+        "at": "2026-12-23T04:50:40+00:00",
+        "id": "2394c964c783db334a924441240f42c693414f2a3556c3eb92c5cf757bd531e3"
+      },
+      {
+        "at": "2026-12-23T04:49:02+00:00",
+        "id": "ee8096caa8d64a97e69f995b100747524e62fb4d34c3168caa303f535c4057a7"
+      },
+      {
+        "at": "2026-12-23T04:44:23+00:00",
+        "id": "d72b4f8d0465cc351e336b83142dfef786fe59801034bfd066634b265736203e"
+      },
+      {
+        "at": "2026-12-23T04:43:39+00:00",
+        "id": "d1e896c0aee5762ed37e564c316f1b8e00b682bdc188c92044bad52428e3cb6a"
+      },
+      {
+        "at": "2026-12-22T19:36:00+00:00",
+        "id": "24df451dd093baa587a6b1617218e31e251855010fd135d3456b9dab3ff2e117"
+      },
+      {
+        "at": "2026-12-21T21:50:39+00:00",
+        "id": "7e248049fe82d1e8ee035da00f29536ab492f36d864e593bf03e2f21d4fee23f"
+      },
+      {
+        "at": "2026-12-21T21:15:39+00:00",
+        "id": "e2ec84388885ff9cd6d5c7fe84c65a277c2dd63b03b43b453932788fd37346a7"
+      },
+      {
+        "at": "2026-12-21T21:13:44+00:00",
+        "id": "be5279fc0ac9fc80d4b9204bdc9e78a023b7f3ee58993bd72a141cd3d07dbda7"
+      },
+      {
+        "at": "2026-12-21T20:13:15+00:00",
+        "id": "661a129c90bacfd0ad389381cbb1a70e66799d61eb76af20a0657f32722eec12"
+      },
+      {
+        "at": "2026-12-21T20:12:35+00:00",
+        "id": "b63a890539f324e1dfaf27f538a2d3eed413a12dc1eaa77d8354817ff1ee3121"
+      },
+      {
+        "at": "2026-12-21T19:20:20+00:00",
+        "id": "eb0d7d50913f2a19d5f2ac14167b6b50d517dbc1cd54f9714006314ac9ce25ac"
+      },
+      {
+        "at": "2026-12-21T19:00:41+00:00",
+        "id": "9df062f202e5eb649a131cda606ef07c3a005ac7a10231b63d6753fef857b346"
+      },
+      {
+        "at": "2026-12-21T18:38:54+00:00",
+        "id": "a13674446fa09854815f2674bbb5c2dfa2df94333f7f27ecbed0329b177ef996"
+      },
+      {
+        "at": "2026-12-21T15:17:50+00:00",
+        "id": "5c065df594f77064f1426fba7e616fdda6dc3f9c2f69af51f31ad00962d72fcc"
       }
     ],
-    "items_30d": 242,
+    "items_30d": 232,
     "items_last_run": 500,
-    "last_check": "2026-12-21T12:34:46.054416+00:00",
+    "last_check": "2026-12-28T13:54:12.910330+00:00",
     "last_error": null,
     "last_error_at": null,
-    "last_modified": "Mon, 21 Dec 2026 12:30:44 GMT",
-    "last_success": "2026-12-21T12:34:46.054416+00:00",
-    "newest_item_at": "2026-12-21T11:43:46+00:00",
+    "last_modified": "Mon, 28 Dec 2026 12:42:26 GMT",
+    "last_success": "2026-12-28T13:54:12.910330+00:00",
+    "newest_item_at": "2026-12-25T19:33:18+00:00",
     "resolved_feed_url": "https://mc.merill.net/rss.xml",
     "suspended_since": null
   },
@@ -2036,25 +1876,21 @@
       }
     ],
     "items_30d": 1,
-    "items_last_run": 10,
-    "last_check": "2026-12-21T12:34:46.054416+00:00",
+    "items_last_run": 0,
+    "last_check": "2026-12-28T13:54:12.910330+00:00",
     "last_error": null,
     "last_error_at": null,
     "last_modified": "Wed, 16 Dec 2026 23:24:05 GMT",
-    "last_success": "2026-12-21T12:34:46.054416+00:00",
+    "last_success": "2026-12-28T13:54:12.910330+00:00",
     "newest_item_at": "2026-12-11T18:45:59+00:00",
     "resolved_feed_url": "https://www.microsoft.com/en-us/copilot/blog/feed/",
     "suspended_since": null
   },
   "powerplatform-blog": {
     "consecutive_failures": 0,
-    "etag": "\"ae0288166b77a6f9dfe385bb25b28f2a-gzip\"",
+    "etag": "\"bafdd549a97b804787e9faab498c031f-gzip\"",
     "health": "healthy",
     "item_dates": [
-      {
-        "at": "2026-11-24T15:00:00+00:00",
-        "id": "3aa44dbdf081971b704581260e61592bb701fb5a20652037b4cf42080b6ce562"
-      },
       {
         "at": "2026-12-07T15:00:00+00:00",
         "id": "d7c5d4904670f15da49b036b34ce5d1e1af2756ca0970559f6e7736035a90f86"
@@ -2076,26 +1912,22 @@
         "id": "6e380d1f9eeb3650cbf7be50179126f136fb3a3dfd143f00a2fbc2949189d55b"
       }
     ],
-    "items_30d": 6,
+    "items_30d": 5,
     "items_last_run": 10,
-    "last_check": "2026-12-21T12:34:46.054416+00:00",
+    "last_check": "2026-12-28T13:54:12.910330+00:00",
     "last_error": null,
     "last_error_at": null,
-    "last_modified": "Fri, 18 Dec 2026 19:41:45 GMT",
-    "last_success": "2026-12-21T12:34:46.054416+00:00",
+    "last_modified": "Wed, 23 Dec 2026 22:17:51 GMT",
+    "last_success": "2026-12-28T13:54:12.910330+00:00",
     "newest_item_at": "2026-12-18T19:41:42+00:00",
     "resolved_feed_url": "https://www.microsoft.com/en-us/power-platform/blog/feed/",
     "suspended_since": null
   },
   "ppweekly": {
     "consecutive_failures": 0,
-    "etag": "W/\"65eab-wwCr7UJKe49R064Wf7p2Ou5nxGI\"",
+    "etag": "W/\"65eab-Ah4jb43aotpC7uFxFMsqnn/H9aU\"",
     "health": "healthy",
     "item_dates": [
-      {
-        "at": "2026-11-23T11:00:07+00:00",
-        "id": "1ee6d32b7fe4fd2f9add9fc2a5272a3e17b700bc1c58942268271396dbabc1b4"
-      },
       {
         "at": "2026-11-30T09:32:58+00:00",
         "id": "7859d9e34f07909bc9eb61e15d6bbd32818eb857fffab982f8ec696b1c873424"
@@ -2113,13 +1945,13 @@
         "id": "b6595726ce37bb4f26715af1acaa8de2aa81b913e969bab8d3578a5e64a82703"
       }
     ],
-    "items_30d": 5,
+    "items_30d": 4,
     "items_last_run": 20,
-    "last_check": "2026-12-21T12:34:46.054416+00:00",
+    "last_check": "2026-12-28T13:54:12.910330+00:00",
     "last_error": null,
     "last_error_at": null,
     "last_modified": null,
-    "last_success": "2026-12-21T12:34:46.054416+00:00",
+    "last_success": "2026-12-28T13:54:12.910330+00:00",
     "newest_item_at": "2026-12-21T07:54:59+00:00",
     "resolved_feed_url": "https://www.ppweekly.com/feed",
     "suspended_since": null
@@ -2131,7 +1963,7 @@
     "item_dates": [],
     "items_30d": 0,
     "items_last_run": 0,
-    "last_check": "2026-12-21T12:34:46.054416+00:00",
+    "last_check": "2026-12-28T13:54:12.910330+00:00",
     "last_error": null,
     "last_error_at": null,
     "last_modified": null,
@@ -2142,20 +1974,12 @@
   },
   "security-blog": {
     "consecutive_failures": 0,
-    "etag": "\"ae1de9c9422cb829630d1c95bf48a21f-gzip\"",
+    "etag": "\"a1a0e7e0b8c0e86a9644b65f602081ab-gzip\"",
     "health": "healthy",
     "item_dates": [
       {
         "at": "2026-11-29T18:15:41+00:00",
         "id": "5e2510ff7137a94893115ec5d38c3f80727184b9a5ab38aa44a158ac46b491ed"
-      },
-      {
-        "at": "2026-11-25T18:09:06+00:00",
-        "id": "318243fd3323f274fb5f8e3db10877a718d71a1a78847d63d2e231386562943e"
-      },
-      {
-        "at": "2026-11-25T17:15:00+00:00",
-        "id": "72e89dfc8fbdb5c55e9f53a0ac224c9282ece75aaebb2cf1151995aa97aaa5a9"
       },
       {
         "at": "2026-12-03T17:00:00+00:00",
@@ -2212,16 +2036,36 @@
       {
         "at": "2026-12-15T19:15:00+00:00",
         "id": "ff54bb598a14b0133036aef9970f1ca1281a75ea6c1cc531e9ca4038a3f5d2eb"
+      },
+      {
+        "at": "2026-12-23T22:22:29+00:00",
+        "id": "2ad78352372629f68aa20f1f704fe1c33d1c80a751f1dce535873437b4456062"
+      },
+      {
+        "at": "2026-12-23T03:35:12+00:00",
+        "id": "929ffc98f1f0c002677bf2e7e143a945a38d2007b9d9dec8302329f74fcb7a7a"
+      },
+      {
+        "at": "2026-12-23T02:43:08+00:00",
+        "id": "91b1498e93754f497a37bf600eb430e66527b1b495f5b72ca623caf55b4ca3f0"
+      },
+      {
+        "at": "2026-12-22T02:00:00+00:00",
+        "id": "3219a00f04be9508de35945bbe3537642683b15779a71d6e6f34c3ec7c41dba3"
+      },
+      {
+        "at": "2026-12-21T16:48:41+00:00",
+        "id": "73d0c4448500b862dbb72fb9c30dbf663edfd8ae9cc017c157f47ee19f4d459d"
       }
     ],
-    "items_30d": 17,
+    "items_30d": 20,
     "items_last_run": 10,
-    "last_check": "2026-12-21T12:34:46.054416+00:00",
+    "last_check": "2026-12-28T13:54:12.910330+00:00",
     "last_error": null,
     "last_error_at": null,
-    "last_modified": "Fri, 18 Dec 2026 17:46:39 GMT",
-    "last_success": "2026-12-21T12:34:46.054416+00:00",
-    "newest_item_at": "2026-12-18T17:00:00+00:00",
+    "last_modified": "Wed, 23 Dec 2026 22:22:33 GMT",
+    "last_success": "2026-12-28T13:54:12.910330+00:00",
+    "newest_item_at": "2026-12-23T22:22:29+00:00",
     "resolved_feed_url": "https://www.microsoft.com/en-us/security/blog/feed/",
     "suspended_since": null
   },
@@ -2285,16 +2129,24 @@
       {
         "at": "2026-12-15T19:20:52+00:00",
         "id": "5f5bc85f75b0f9b219964dbb5ed8972924ea0d87d18adbca9dccf4c1ccdee9b4"
+      },
+      {
+        "at": "2026-12-22T21:37:08+00:00",
+        "id": "08b270459270aa3a69cf4db76f0b678aefd4f8faeaf28f4963be95306dab6694"
+      },
+      {
+        "at": "2026-12-21T17:08:09+00:00",
+        "id": "9d1298340991b895649a1ccbcaea0c9c2fdbca92ffd5f7d42bf03f949dd61711"
       }
     ],
-    "items_30d": 14,
+    "items_30d": 16,
     "items_last_run": 20,
-    "last_check": "2026-12-21T12:34:46.054416+00:00",
+    "last_check": "2026-12-28T13:54:12.910330+00:00",
     "last_error": null,
     "last_error_at": null,
     "last_modified": null,
-    "last_success": "2026-12-21T12:34:46.054416+00:00",
-    "newest_item_at": "2026-12-17T22:24:10+00:00",
+    "last_success": "2026-12-28T13:54:12.910330+00:00",
+    "newest_item_at": "2026-12-22T21:37:08+00:00",
     "resolved_feed_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-copilot-blog",
     "suspended_since": null
   },
@@ -2302,19 +2154,14 @@
     "consecutive_failures": 0,
     "etag": null,
     "health": "healthy",
-    "item_dates": [
-      {
-        "at": "2026-11-26T00:09:11+00:00",
-        "id": "6fb5e1b72ec9636a5e242c5508c58eed77da01a4818b3899086e1d0335790a56"
-      }
-    ],
-    "items_30d": 1,
+    "item_dates": [],
+    "items_30d": 0,
     "items_last_run": 19,
-    "last_check": "2026-12-21T12:34:46.054416+00:00",
+    "last_check": "2026-12-28T13:54:12.910330+00:00",
     "last_error": null,
     "last_error_at": null,
     "last_modified": null,
-    "last_success": "2026-12-21T12:34:46.054416+00:00",
+    "last_success": "2026-12-28T13:54:12.910330+00:00",
     "newest_item_at": "2026-11-26T00:09:11+00:00",
     "resolved_feed_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=copilot-studio-blog",
     "suspended_since": null
